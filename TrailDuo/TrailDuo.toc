@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: TrailDuo
+## Notes: A quiet leveling preset and bar shortcuts for two adventurers. Type /trail.
+## Version: 1.0.0
+## SavedVariables: TrailDuoDB
+## SavedVariablesPerCharacter: TrailDuoChar
+## OptionalDeps: BuddiesQuestForever, Questie, Leatrix_Plus, Leatrix_Maps, Wowdee, Spoken, Spoken_Quests, Baganator, AutoSpellRanks
+
+Preset.lua
+TrailDuo.lua

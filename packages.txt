@@ -1,0 +1,17 @@
+33cccb633e43ea8d6703c09e991d8ca51fe5641e9291f0b6b6cc3919d5dd95fa https://edge.forgecdn.net/files/9502/146/Questie-v12.6.4.zip Questie
+f07c6cb18a723c8fba824038ffaaf5de23ab5c8ecd1d9235b122f06a59666f0c https://edge.forgecdn.net/files/9514/215/QuestieDB-1.0.13-Forever.zip QuestieDB
+b4583a24ff0fc5c17871c9e4cb631c83482597b01abb276ed3b67141b255f30f https://edge.forgecdn.net/files/9511/473/QuestieTrace-v1.9.2.zip QuestieTrace
+746192ebe1a9de2ad34d19c85884f9161532bf3b6bd400bb78cdadb478ff3c8d https://edge.forgecdn.net/files/9511/69/Spoken-3.8.4.zip Spoken,SpokenContributions,Spoken_Bosses,Spoken_Places,Spoken_Quests,Spoken_Readables
+6358b721d9f87afe3ce583a147307e65758bb4ebf49fbee14c4e39097dec6cc3 https://edge.forgecdn.net/files/9471/872/Leatrix_Plus-1.60.29-forever.zip Leatrix_Plus
+c322527e05873189273fdb6cf11ed0e405ae4529c283b883a77a12ca021e4b36 https://edge.forgecdn.net/files/9467/345/Leatrix_Maps-1.60.28-forever.zip Leatrix_Maps
+1980ea4ca38acab2d3e1a723b00ce67b7966350e15335b700a14f9bc6cb080e8 https://edge.forgecdn.net/files/9512/960/Baganator-846.zip Baganator
+df476af872dc4088cf48354d30c069a58136c8e6c721c2d7e7ae4f14c9d8182b https://edge.forgecdn.net/files/9511/150/Syndicator-290.zip Syndicator
+d76034117bb9eaa6fd0ce52a62ac5a6ecb390c9feb4bef8744bf4c5dfc004666 https://edge.forgecdn.net/files/9511/151/Auctionator-343.zip Auctionator
+36a89e4ee7876920e05faab723715da5c9e105dcea9e34158c7fc56c55d6dd90 https://edge.forgecdn.net/files/9387/518/SpokenQuestsAudioShared-2.5.0.zip SpokenQuestsAudioShared
+f71ae9e22b500e63715acb55613ed1a6161c0d26505281e0b3f363402fffc979 https://edge.forgecdn.net/files/9387/503/SpokenQuestsAudioAlliance-2.5.0.zip SpokenQuestsAudioAlliance
+fee798de053d985725e48ba1fd98e5e5693238861a408c81cf35be39f16dfe40 https://edge.forgecdn.net/files/9387/535/SpokenQuestsAudioGossip-2.5.0.zip SpokenQuestsAudioGossip
+367510e4f2c34391f517ecec5733f68129a0c8ee4ae3e8b385f3d1b866e48c5b https://edge.forgecdn.net/files/9452/701/SpokenPlacesAudio-2.1.1.zip SpokenPlacesAudio
+2c22c65eccb105faebe8d03703caad4855369c1183fc4370dc419047379f1121 https://edge.forgecdn.net/files/9510/829/BuddiesQuestForever-CurseForge.zip BuddiesQuestForever
+084b7e4a4fad59fc2a7ff442adca912f6cb585a574265e75548efb2b278db7cd https://edge.forgecdn.net/files/9786/788/Wowdee-2.1.6-addon.zip Wowdee
+ab8249a61d48b2a18d79f02461cb8e8160e4e1d5e764a5c57fd40814b066f731 https://edge.forgecdn.net/files/9575/437/AutoSpellRanks-1.2.0-forever.zip AutoSpellRanks
+7ef8d681a54b8b36c3096763795d45ec85f086df1135a70668f9fe7695bebbfa https://edge.forgecdn.net/files/9387/465/SpokenReadablesAudio-2.3.0.zip SpokenReadablesAudio

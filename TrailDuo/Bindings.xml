@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="TRAILDUO_VIEW" header="TRAILDUO" category="ADDONS">SlashCmdList.TRAILDUO("view")</Binding>
+    <Binding name="TRAILDUO_ROAM" category="ADDONS">SlashCmdList.TRAILDUO("roam")</Binding>
+    <Binding name="TRAILDUO_BOOK" category="ADDONS">SlashCmdList.TRAILDUO("book")</Binding>
+</Bindings>
