@@ -41,6 +41,36 @@ class Setup {
             throw new Exception("Close World of Warcraft and run setup again.");
     }
 
+    internal static void Upgrade(string game) {
+        var folder = Path.Combine(game, "Interface", "AddOns", "TrailDuo");
+        var toc = Path.Combine(folder, "TrailDuo.toc");
+        if (!File.Exists(toc) || !File.Exists(Path.Combine(folder, "TrailDuo.lua")) ||
+            !File.Exists(Path.Combine(folder, "Preset.lua")))
+            throw new Exception("Install the full TrailDuo pack first.");
+        var lines = File.ReadAllLines(toc);
+        if (!lines.Contains("TrailDuo.lua") || !lines.Contains("Preset.lua") ||
+            !lines.Any(l=>l=="## Version: 1.0.0" || l=="## Version: 1.1.0"))
+            throw new Exception("This update needs TrailDuo 1.0 or 1.1.");
+        var backup = Path.Combine(game, "TrailGuideBackup-"+Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(backup);
+        var guide = Path.Combine(folder,"Guide.lua");
+        var hadGuide = File.Exists(guide);
+        File.Copy(toc,Path.Combine(backup,"TrailDuo.toc"));
+        if (hadGuide) File.Copy(guide,Path.Combine(backup,"Guide.lua"));
+        try {
+            using (var source=Resource("Guide.lua"))
+            using (var output=File.Create(guide)) source.CopyTo(output);
+            File.WriteAllLines(toc,lines.Where(l=>l!="Guide.lua")
+                .Select(l=>l=="## Version: 1.0.0" ? "## Version: 1.1.0" : l)
+                .Concat(new[]{"Guide.lua"}));
+        } catch {
+            File.Copy(Path.Combine(backup,"TrailDuo.toc"),toc,true);
+            if (hadGuide) File.Copy(Path.Combine(backup,"Guide.lua"),guide,true);
+            else if (File.Exists(guide)) File.Delete(guide);
+            throw;
+        }
+    }
+
     [STAThread]
     static void Main() {
         Application.EnableVisualStyles();
@@ -48,6 +78,14 @@ class Setup {
             ClosedGame();
             var game = FindGame();
             if (game == null) return;
+#if GUIDE
+            if (MessageBox.Show("Add the character guide and town reminders to TrailDuo?\n\n"+game+
+                "\n\nAt level 10 the guide fills empty Wowdee plans. You spend points and train professions yourself.",
+                "TrailDuo | Guide update", MessageBoxButtons.YesNo, MessageBoxIcon.Question)!=DialogResult.Yes) return;
+            ClosedGame();
+            Upgrade(game);
+            MessageBox.Show("Ready. Log in to see the guide. Use /trail setup to reopen it.", "TrailDuo");
+#else
             if (MessageBox.Show("Install 23 addon folders for Alliance, including Spoken audio and TrailDuo?\n\n"+game+
                 "\n\nAbout 2.1 GB to download. Matching folders will be backed up. Other addons and saved settings stay in place. Please keep WoW and addon managers closed.",
                 "TrailDuo | WoW Forever", MessageBoxButtons.YesNo, MessageBoxIcon.Question)!=DialogResult.Yes) return;
@@ -59,12 +97,13 @@ class Setup {
             window.Shown += async delegate {
                 try {
                     var backup = await Task.Run(() => Install(game, s => window.Invoke(new Action(() => label.Text=s))));
-                    MessageBox.Show(window, "All 23 addon folders installed. Start WoW Forever and type /trail check."+
+                    MessageBox.Show(window, "All 23 addon folders installed. Start WoW Forever for your character guide."+
                         (backup==null ? "" : "\n\nPrevious folders saved in\n"+backup), "TrailDuo | Ready");
                 } catch(Exception e) { Error(e); }
                 window.Close();
             };
             Application.Run(window);
+#endif
         } catch(Exception e) { Error(e); }
     }
 
@@ -123,7 +162,7 @@ class Setup {
                 }
             }
             Directory.CreateDirectory(Path.Combine(stage,"TrailDuo"));
-            foreach (var name in new[]{"TrailDuo.toc","TrailDuo.lua","Preset.lua","Bindings.xml"})
+            foreach (var name in new[]{"TrailDuo.toc","TrailDuo.lua","Preset.lua","Bindings.xml","Guide.lua"})
                 using (var input=Resource(name))
                 using (var output=File.Create(Path.Combine(stage,"TrailDuo",name))) input.CopyTo(output);
             if (names.Distinct().Count()!=23 || names.Any(name=>Directory.GetFiles(Path.Combine(stage,name),"*.toc").Length==0))

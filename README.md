@@ -8,6 +8,14 @@ Setup finds common World of Warcraft installations on local drives. If prompted,
 
 [Open the illustrated first-login guide](https://noahlincke.github.io/trailduo-installer/) for class plans, profession pairs, group setup and an addon reference.
 
+## Already installed?
+
+[Update just the in-game guide on Windows](https://github.com/noahlincke/trailduo-installer/releases/latest/download/TrailDuo-Guide.exe) with WoW closed. This keeps custom bindings and other addons. It backs up the previous manifest and any existing guide in a TrailGuideBackup folder under _forever_.
+
+The four-page guide opens once per character and resumes after Later on the next login. Use /trail setup anytime. At level 10 and above, TrailDuo fills an empty active Wowdee plan only if the whole class build fits. Learned professions take priority over the suggested pair. You still train skills, spend points and buy equipment in game.
+
+Use /trail town to show your money and shopping priorities. Rest areas and merchants trigger reminders up to once every ten minutes per character. These are class suggestions, not a live vendor price comparison.
+
 ## What's included
 
 The Alliance setup includes BuddiesQuestForever, Questie, QuestieDB, QuestieTrace, Leatrix Plus and Maps, Auto Spell Ranks, Baganator, Syndicator, Auctionator, Wowdee, Spoken with Alliance, Shared, Gossip, Places and Readables audio, and TrailDuo.
