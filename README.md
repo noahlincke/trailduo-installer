@@ -6,6 +6,8 @@ Close WoW and your addon manager, open the download and choose **Yes**. Keep the
 
 Setup finds common World of Warcraft installations on local drives. If prompted, select Wow.exe inside the _forever_ folder. No GitHub account or addon manager is needed.
 
+[Open the illustrated first-login guide](https://noahlincke.github.io/trailduo-installer/) for class plans, profession pairs, group setup and an addon reference.
+
 ## What's included
 
 The Alliance setup includes BuddiesQuestForever, Questie, QuestieDB, QuestieTrace, Leatrix Plus and Maps, Auto Spell Ranks, Baganator, Syndicator, Auctionator, Wowdee, Spoken with Alliance, Shared, Gossip, Places and Readables audio, and TrailDuo.

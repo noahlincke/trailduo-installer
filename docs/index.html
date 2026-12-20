@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TrailDuo • First night in WoW Forever</title>
+<style>
+:root{color-scheme:dark;--ink:#f6efdb;--dim:#afc0c4;--gold:#ffcf88;--mint:#88e1c4;--line:#33454b}
+*{box-sizing:border-box}body{background:#101b21;color:var(--ink);font:16px/1.55 system-ui;margin:0}main{max-width:930px;margin:auto;padding:34px 5% 70px}header{position:relative;overflow:hidden;padding:15px 0}svg{width:42%;position:absolute;right:0;bottom:0;z-index:-1}small,label{font:bold 12px system-ui;letter-spacing:1.6px;text-transform:uppercase;color:var(--mint)}h1,h2{font:normal clamp(36px,6vw,62px)/1.1 Georgia;margin:12px 0}h2{font-size:31px}h3,p{margin:6px 0 12px}p,li{color:var(--dim)}b,strong{color:var(--ink)}nav,.grid,.row{display:flex;gap:10px;flex-wrap:wrap}nav{margin:18px 0 34px}button,select,input,a{font:inherit;color:var(--ink);background:#1b2b33;border:1px solid var(--line);padding:10px 14px;border-radius:9px;max-width:100%}button,a{cursor:pointer;text-decoration:none}button:hover,a:hover,button[aria-selected=true]{color:var(--gold);border-color:var(--gold)}article,details{border:1px solid var(--line);border-radius:14px;padding:18px;background:#16252c;margin:12px 0}.grid article{flex:1 1 190px;margin:0}.row>*{flex:1 1 150px}summary{cursor:pointer;color:var(--gold);font-weight:600}code{display:inline-block;color:var(--mint);background:#0b171d;border-radius:5px;padding:1px 6px;font:15px/1.6 monospace}li{padding:5px 0}ol{padding-left:24px}li::marker{color:var(--gold);font-weight:bold}section[hidden]{display:none}.hot{color:var(--gold)}footer{font-size:14px;margin-top:35px;color:var(--dim)}.key{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}.key b{color:var(--gold);min-width:100px}input,select{display:block;width:100%;margin-top:7px;text-transform:none;letter-spacing:0;font:16px system-ui}#save{background:var(--mint);color:#102425;font-weight:bold}#save:hover{border-color:white}#saved{margin-top:14px}#saved button{margin:3px}#saved button:last-child{color:#f7b595} @media(max-width:570px){svg{opacity:.4}main{padding-top:14px}nav button{flex:1 1 40%;padding:9px 4px}article{padding:14px}.key{display:block}.key b{display:block}}
+</style>
+<main><header><small>TrailDuo &nbsp; / &nbsp; WoW Forever</small><h1>First night together</h1>
+<svg viewBox="0 0 340 150" aria-hidden="true"><path fill="#24434b" d="M0 150L96 55 130 84 206 5 340 150"/><path fill="#507674" d="M145 69L206 5 262 66 222 46 210 62 188 43Z"/><path fill="#193539" d="M0 150L90 99 152 122 302 55 340 83V150"/><path fill="none" stroke="#ffcf88" stroke-dasharray="4 5" stroke-width="2" d="M45 145Q98 106 167 126T235 105 290 79"/><circle fill="#ffcf88" cx="290" cy="79" r="5"/></svg></header>
+<nav aria-label="Walkthrough"></nav>
+<section><small>01 &nbsp; / &nbsp; First login</small><h2>One arrow, one tracker</h2>
+<div class="grid"><article><small>01 &nbsp; Navigate</small><h3>Buddies Quest Forever</h3><p>Where do we go next? Follow its arrow. Open the full tracker to see who still needs drops.</p><code>/bqf</code></article>
+<article><small>02 &nbsp; Locate</small><h3>Questie + QuestieDB</h3><p>Where is that quest? Open the map to find pins for pickups and objectives. Keep its tracker off.</p><b>M &nbsp;·&nbsp; World map</b></article>
+<article><small>03 &nbsp; Plan</small><h3>Wowdee</h3><p>What do I learn or equip? Use its talent plans, profession goals and item tooltips. Leave its route guide off.</p><code>/wowdee builds</code></article></div>
+<article><h3>Do this on both characters</h3><ol>
+<li>Log in and type <code>/trail check</code>. Missing folders need attention. Settings differences are normal on a fresh install.</li>
+<li>Open <code>/bqf</code>, review the starting area and choose <b>Build My Route</b>. Each player builds their own route.</li>
+<li>Choose the optional preset below or set the trackers manually. Then pick your class under <b>Character</b>.</li></ol>
+<details><summary>Optional preset • review before applying</summary><p>Enables auto-loot, grey sales, repairs with your gold, leader following and party quest hints. It quiets Buddies, keeps Questie pins, hides duplicate trackers and Wowdee hub buttons, favors Baganator, and adjusts maps and narration. Some settings affect other characters. Quest acceptance and turn-in stay manual.</p><p>Type <code>/trail apply</code> then <code>/reload</code>. Run <code>/trail check</code> again. To reverse the preset, leave roam mode if active, type <code>/trail undo</code> then <code>/reload</code>.</p></details>
+<p>Prefer manual setup? Keep the Buddies tracker and arrow. Disable Questie’s tracker and Wowdee’s guide, tracker and bag replacement. Keep Wowdee tooltips enabled.</p></article>
+<button data-go="1">Choose a character →</button></section>
+<section hidden><small>02 &nbsp; / &nbsp; Character</small><h2>Plan your next level</h2>
+<div class="row"><label>Class<select id="hero"></select></label><label>Goal<select id="goal"><option>Wowdee leveling plan</option><option>Custom talent plan</option></select></label></div>
+<article id="build"></article>
+<article><h3>Choose a profession pair</h3><label>Profession choice<select id="choice"></select></label><div id="job"></div><p>Train in game, open each profession once, then use <code>/wowdee professions</code> → <b>Plans &amp; materials</b>. Pick a small target and save a skill target or materials goal when offered. Training and crafting are manual.</p><p>For a duo, split the work. One player can make potions while the other crafts gear or bags. Keep existing professions if you like them.</p></article>
+<article><h3>Remember this choice</h3><p>Use a different nickname for each alt. Saving the same nickname updates its card. Cards stay in this browser only. Pair the actual plan inside Wowdee using the steps above.</p><div class="row"><label>Nickname<input id="nick" maxlength="35" placeholder="My main"></label></div><p></p><button id="save">Save card</button> <span id="notice" role="status"></span><div id="saved"></div></article>
+<button data-go="2">Meet your buddy →</button></section>
+<section hidden><small>03 &nbsp; / &nbsp; Party play</small><h2>Test one quest together</h2>
+<article><ol><li>Group up in the same area. Make the navigator party leader. Each player opens <code>/bqf options</code> and reviews <b>Share My Progress With My Party</b> and <b>Share Quests With My Party</b>. The first sends progress. The second shows sharing and hand-in hints.</li>
+<li>On the follower, check leader following. <code>/bqf party</code> flips it on or off. Read the chat confirmation. The arrow guides you and you move your character.</li>
+<li>Compare the actual quest name in both logs. Share it if eligible. Class quests and prerequisites can differ.</li>
+<li>Type <code>/trail view</code> to switch from the Mini Bar to full progress. Collect one item. Look for both counters before moving on.</li></ol>
+<small>Example • ready to leave?</small><div class="key"><b>You</b><progress value="6" max="6"></progress> 6 / 6</div><div class="key"><b>Buddy</b><progress value="4" max="6"></progress> 4 / 6</div><p>Stay for two more drops for your buddy. Confirm both logs before turning in.</p></article>
+<details><summary>Missing your buddy or arrow?</summary><p>Finish combat, check both sharing settings and confirm the party leader. Use <code>/trail check</code>. If you used roam, toggle it back with <code>/trail roam</code>. Otherwise try <code>/bqf show</code> and <code>/bqf arrow on</code>. Scout is separate from party progress. Review its wider sharing settings with <code>/bsf</code>.</p></details>
+<button data-go="3">Explore the addon kit →</button></section>
+<section hidden><small>04 &nbsp; / &nbsp; Field reference</small><h2>What’s in the 23 folders?</h2><p>Several folders work together. Open a group to see what to try.</p>
+<div id="kit"></div></section>
+<footer>TrailDuo 1.0.0 &nbsp;·&nbsp; Alliance audio &nbsp;·&nbsp; Wowdee 2.1.6 &nbsp;·&nbsp; Buddies 1.0.20<br>Type commands in WoW chat, one at a time. This guide cannot change your game.</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id), hero=$('hero'), goal=$('goal'), choice=$('choice');
+const tabs=['Start here','Character','Play together','Addon kit'];
+document.querySelector('nav').innerHTML=tabs.map((t,i)=>'<button data-go="'+i+'">'+t+'</button>').join('');
+function go(n){
+ document.querySelectorAll('section').forEach((e,i)=>e.hidden=i!==n);
+ document.querySelectorAll('nav button').forEach((e,i)=>e.setAttribute('aria-selected',i===n));
+}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{go(+b.dataset.go);window.scrollTo(0,0)});go(0);
+const jobs=[
+['Skinning + Leatherworking','Skin beasts you already fight. Make leather gear and armor kits.'],
+['Mining + Blacksmithing','Gather copper and smelt bars for weapons and armor.'],
+['Tailoring + Enchanting','Save cloth for bags and gear. Disenchant spare eligible items after comparing their sale value.'],
+['Herbalism + Alchemy','Gather herbs for healing and mana potions to share.'],
+['Mining + Engineering','Save ore and stone for gadgets and explosives.'],
+['Skinning + Herbalism','Sell leather and herbs while deciding what to craft.']];
+const classes={
+Druid:['Feral','0 / 46 / 5','Use Cat Form for damage and Bear Form if enemies turn on you.',0,'Feral Combat'],
+Hunter:['Beast Mastery','31 / 20 / 0','Send your pet in first. Give it time to hold the target before shooting.',0,'Beast Mastery'],
+Mage:['Frost','3 / 0 / 48','Open with Frostbolt. Freeze a close target with Frost Nova and step away.',2,'Frost'],
+Paladin:['Retribution','18 / 0 / 33','Use a two-handed weapon. Keep enough mana for an emergency heal.',1,'Retribution'],
+Priest:['Shadow','15 / 0 / 36','Use your wand to conserve mana. Leave enough for a shield or heal.',3,'Discipline'],
+Rogue:['Combat','19 / 32 / 0','Build combo points with Sinister Strike and finish with Eviscerate.',0,'Subtlety'],
+Shaman:['Enhancement','11 / 40 / 0','Try a slow two-handed weapon and Windfury Weapon once available. The installer includes Alliance quest audio only.',0,'Elemental'],
+Warlock:['Affliction','46 / 5 / 0','Let your Voidwalker engage, then apply damage over time and use Drain Life.',2,'Affliction'],
+Warrior:['Arms','31 / 20 / 0','Use a two-handed weapon for leveling. For shield tanking, consider a custom Protection plan.',1,'Protection']};
+Object.keys(classes).forEach(k=>hero.add(new Option(k,k)));jobs.forEach(([j],i)=>choice.add(new Option(j,i)));
+function render(){
+ const [spec,points,tip,j,alt]=classes[hero.value], custom=goal.selectedIndex;
+ $('build').innerHTML='<small>'+hero.value+' &nbsp; / &nbsp; '+(custom?'Manual example':'Built into Wowdee')+'</small><h2>'+(custom?alt:spec+' leveling')+'</h2>'+(custom?
+ '<p>Use <code>/wowdee talents</code> on the character you want. Plan your own order in the '+alt+' tree. Check each prerequisite and save a named plan if you want to keep it. Skip the ready-made build button.</p>':
+ '<p class="hot">'+points+' &nbsp;·&nbsp; Final points in tree order</p><p>'+tip+'</p><ol><li>Log into the intended '+hero.value+'. Open the game talent window once when available. Save any existing plan you want to keep first.</li><li>Type <code>/wowdee builds</code> and click <b>'+spec+' leveling</b> for your class. This replaces the active plan for the logged-in character. Check for missing talents or a partial match.</li><li>Open <code>/wowdee talents</code> to see the next point. Repeat on each alt.</li></ol>')+
+ '<p><b>Spend points yourself</b> in the game talent window. Loading a plan does not respec you.</p>';
+ choice.value=j;jobText();
+}
+function jobText(){ $('job').innerHTML='<p><b>Suggested for '+hero.value+'</b> · '+jobs[classes[hero.value][3]][0]+'</p><p><b>Your choice</b> · '+jobs[choice.value][0]+'<br>'+jobs[choice.value][1]+'</p>' }
+hero.onchange=render;goal.onchange=()=>{const prev=choice.value;render();choice.value=prev;jobText()};choice.onchange=jobText;render();
+let cards=[];try{cards=JSON.parse(localStorage.getItem('trail1')||'[]')}catch{}
+function store(){try{localStorage.setItem('trail1',JSON.stringify(cards));$('notice').textContent='Saved on this device'}catch{$('notice').textContent='Session only'}list()}
+function list(){
+ $('saved').replaceChildren();
+ cards.forEach(([name,c,g,j],i)=>{
+ const row=document.createElement('div'),open=document.createElement('button'),del=document.createElement('button');
+ open.textContent=name+' · '+c+' · '+classes[c][g?4:0]+' · '+jobs[j][0];
+ open.onclick=()=>{hero.value=c;goal.selectedIndex=g;render();choice.value=j;jobText();$('nick').value=name;window.scrollTo(0,0)};
+ del.textContent='Remove';del.onclick=()=>{cards.splice(i,1);store()};row.append(open,del);$('saved').append(row);
+ });
+}
+$('save').onclick=()=>{const name=$('nick').value.trim();if(!name){$('notice').textContent='Enter a nickname first';return}
+ cards=cards.filter(x=>x[0]!==name);cards.push([name,hero.value,goal.selectedIndex,+choice.value]);store()};list();
+const kit=[
+['Find quests & travel','BuddiesQuestForever, Questie, QuestieDB, QuestieTrace','Buddies gives directions. Questie draws pins using its database. QuestieTrace collects quest data and can be disabled if you prefer.'],
+['Gear & character planning','Wowdee, AutoSpellRanks','Hover over a gear drop to compare it. Wowdee handles planning. AutoSpellRanks helps update action buttons after training a new rank. Review Wowdee whisper history settings if you want to limit local records.'],
+['Bags & auctions','Baganator, Syndicator, Auctionator','Open bags to search items. Syndicator supplies inventory data. Visit an auction house to compare prices with Auctionator.'],
+['Maps & vendor stops','Leatrix_Maps, Leatrix_Plus','Look for coordinates and zone levels on the map. Review auto-repair and grey sales before your first vendor visit.'],
+['Stories & voice packs','Spoken, SpokenContributions, Spoken_Bosses, Spoken_Places, Spoken_Quests, Spoken_Readables, SpokenPlacesAudio, SpokenQuestsAudioAlliance, SpokenQuestsAudioGossip, SpokenQuestsAudioShared, SpokenReadablesAudio','Try Play on a quest. Use <code>/sp settings</code> for narration, <code>/sp skip</code> to move on and <code>/sp compendium</code> to revisit stories. Audio packs load as needed. Some lines have no recording.'],
+['Shortcuts & preset','TrailDuo','<code>/trail view</code> switches tracker sizes. <code>/trail roam</code> hides or restores directions. <code>/trail book</code> opens dungeon planning or current dungeon quests. <code>/trail macros</code> optionally creates character macros to drag to a bar.']];
+$('kit').innerHTML=kit.map(([title,folders,tip])=>'<details><summary>'+title+' · '+folders.split(', ').length+'</summary><p>'+tip+'</p><small>Folders</small><p style="overflow-wrap:anywhere">'+folders+'</p></details>').join('');
+</script></html>
